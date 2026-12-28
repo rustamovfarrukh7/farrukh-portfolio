@@ -1,56 +1,45 @@
-ФАРРУХ ТЕШАБОЕВ
+# Фаррух Тешабоев
 
-Видеомонтажёр | Motion Designer
+### Video Editor &nbsp;·&nbsp; Motion Designer
 
-Добро пожаловать в моё творческое портфолио!
+Создаю динамичные видеоролики, рекламные проекты и анимацию.
 
-Я занимаюсь видеомонтажом и моушн-дизайном. Создаю динамичные видеоролики, рекламные проекты, анимации и современный визуальный контент.
+[**Проекты**](#проекты) &nbsp;·&nbsp; [**Навыки**](#навыки) &nbsp;·&nbsp; [**Образование**](#образование) &nbsp;·&nbsp; [**Контакты**](#контакты)
 
-ОБО МНЕ
+</div>
 
-Видеомонтаж
+---
 
-Motion Design
+## Проекты
 
-2D и 3D анимация
+| № | Проект | Видео |
+|:---:|:---|:---:|
+| 01 | **SUS Mebel**<br>Рекламный видеоролик для мебельной компании | [▶&nbsp;Смотреть](https://t.me/t_farrukh/6) |
+| 02 | **Reels Video**<br>Монтаж видеоролика для социальных сетей | [▶&nbsp;Смотреть](https://t.me/t_farrukh/4) |
+| 03 | **Yandex Music**<br>Рекламный анимационный проект | [▶&nbsp;Смотреть](https://t.me/t_farrukh/8) |
+| 04 | **Pro Web Design**<br>Видеопроект о веб-дизайне | [▶&nbsp;Смотреть](https://t.me/t_farrukh/5) |
+| 05 | **Monster Reklama**<br>Рекламный видеопроект | [▶&nbsp;Смотреть](https://t.me/t_farrukh/7) |
+| 06 | **Reels 2**<br>Монтаж видеоролика для социальных сетей | [▶&nbsp;Смотреть](https://t.me/t_farrukh/11) |
+| 07 | **Edit**<br>Видеомонтаж | [▶&nbsp;Смотреть](https://t.me/t_farrukh/14) |
 
-Создание рекламных видеороликов
+<sub>Видео открываются в Telegram.</sub>
 
-Цветокоррекция
+## Навыки
 
-Работа с визуальными эффектами
+- **Монтаж:** видеомонтаж, рекламные видеоролики
+- **Анимация:** Motion Design, 2D Animation, 3D Animation
+- **Обработка:** цветокоррекция, Visual Effects
 
-ПРОГРАММЫ
+**Программы**
 
-Adobe After Effects
+![Adobe After Effects](https://img.shields.io/badge/Adobe-After%20Effects-9999FF?style=for-the-badge&labelColor=1F1F3D)
+![Adobe Premiere Pro](https://img.shields.io/badge/Adobe-Premiere%20Pro-EA77FF?style=for-the-badge&labelColor=2A0A3D)
 
-Adobe Premiere Pro
+## Образование
 
-МОИ ПРОЕКТЫ
+**Курс «Видеомонтаж и Motion Design»** — обучение завершено, дипломный проект защищён.
 
-Проекты
-№	Проект	Видео
-01	SUS Mebel
-Рекламный видеоролик для мебельной компании	▶ Смотреть
-02	Reels Video
-Монтаж видеоролика для социальных сетей	▶ Смотреть
-03	Yandex Music
-Рекламный анимационный проект	▶ Смотреть
-04	Pro Web Design
-Видеопроект о веб-дизайне	▶ Смотреть
-05	Monster Reklama
-Рекламный видеопроект	▶ Смотреть
-06	Reels 2
-Монтаж видеоролика для социальных сетей	▶ Смотреть
-07	Edit
-Видеомонтаж	▶ Смотреть 
+## Контакты
 
-КОНТАКТЫ
-
-Имя: Фаррух Тешабоев
-
-Telegram: farra770
-
-Email: farruxteshaboev6gmail.com
-
-Спасибо за просмотр моего портфолио!
+- **Email:** [farruxteshaboev6@gmail.com](mailto:farruxteshaboev6@gmail.com)
+- **Telegram:** [@farra770](https://t.me/farra770)
