@@ -34,19 +34,18 @@ Adobe Premiere Pro
 
 Рекламный видеоролик для мебельной компании.
 
-▶ Смотреть видео
+https://t.me/t_farrukh/6
 
 02. Reels Video
 
 Монтаж динамичного видеоролика для социальных сетей.
 
-▶ Смотреть видео
+https://t.me/t_farrukh/4
 
 03. Yandex Music
 
 Рекламный анимационный проект для Yandex Music.
-
-▶ Смотреть видео
+https://t.me/t_farrukh/8
 
 Контакты
 
